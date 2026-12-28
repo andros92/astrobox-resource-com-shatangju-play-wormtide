@@ -3,7 +3,7 @@
     "id": "com.shatangju.play.wormtide",
     "restype": "quick_app",
     "name": "百战天虫",
-    "description": "两队小虫隔着起伏的地形轮流开炮。拖动地图查看落点，走位、跳跃、换武器。纵向拖动调整角度，按住蓄力，松手发射。下一回合，地面可能就少了一块。\n\n游戏免费。首次游玩请从外部链接下载同名工具 1.1.4，先转存再下载。安卓用同步器 APK，苹果或电脑用 AstroBox 插件 ABP，二选一。作者可能获得网盘佣金，用于维护游戏。\n\n手环停在二维码页，保持亮屏。安卓让小米运动健康后台连接，打开同名同步器。苹果或电脑用 AstroBox 单独连接并导入插件。授权后点「解锁游戏」，成功后自动进入主菜单，之后可离线玩。预览取自手环模拟器。",
+    "description": "苹果和 Windows 用户也可以玩，下载网盘里的插件即可激活。\n\n两队小虫隔着起伏的地形轮流开炮。拖动地图查看落点，走位、跳跃、换武器。纵向拖动调整角度，按住蓄力，松手发射。下一回合，地面可能就少了一块。\n\n游戏免费。首次游玩请从外部链接下载同名工具 1.1.4，先转存再下载。安卓用同步器 APK，苹果或电脑用 AstroBox 插件 ABP，二选一。作者可能获得网盘佣金，用于维护游戏。\n\n手环停在二维码页，保持亮屏。安卓让小米运动健康后台连接，打开同名同步器。苹果或电脑用 AstroBox 单独连接并导入插件。授权后点「解锁游戏」，成功后自动进入主菜单，之后可离线玩。预览取自手环模拟器。",
     "preview": [
       "media/1.png",
       "media/2.png",
@@ -37,6 +37,46 @@
     "xmb9p": {
       "version": "1.1.4",
       "file_name": "downloads/百战天虫-Pro-1.1.4.rpk",
+      "versionCode": 114
+    },
+    "xmb10": {
+      "version": "1.1.4",
+      "file_name": "downloads/百战天虫-手环9-10-11-1.1.4.rpk",
+      "versionCode": 114
+    },
+    "xmb10nfc": {
+      "version": "1.1.4",
+      "file_name": "downloads/百战天虫-手环9-10-11-1.1.4.rpk",
+      "versionCode": 114
+    },
+    "xmb11": {
+      "version": "1.1.4",
+      "file_name": "downloads/百战天虫-手环9-10-11-1.1.4.rpk",
+      "versionCode": 114
+    },
+    "xmb11nfc": {
+      "version": "1.1.4",
+      "file_name": "downloads/百战天虫-手环9-10-11-1.1.4.rpk",
+      "versionCode": 114
+    },
+    "xmb9": {
+      "version": "1.1.4",
+      "file_name": "downloads/百战天虫-手环9-10-11-1.1.4.rpk",
+      "versionCode": 114
+    },
+    "xmrw5": {
+      "version": "1.1.4",
+      "file_name": "downloads/百战天虫-RedmiWatch5-eSIM-6-1.1.4.rpk",
+      "versionCode": 114
+    },
+    "xmrw5xring": {
+      "version": "1.1.4",
+      "file_name": "downloads/百战天虫-RedmiWatch5-eSIM-6-1.1.4.rpk",
+      "versionCode": 114
+    },
+    "xmrw6": {
+      "version": "1.1.4",
+      "file_name": "downloads/百战天虫-RedmiWatch5-eSIM-6-1.1.4.rpk",
       "versionCode": 114
     }
   },
